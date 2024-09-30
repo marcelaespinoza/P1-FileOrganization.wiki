@@ -17,7 +17,7 @@ AVL //COMPLETAR
 
 ## Objetivos
 Desarrollar un sistema de base de datos que combine el modelo relacional basado en tablas con técnicas avanzadas de recuperación de información para optimizar el manejo de grandes volúmenes de datos textuales y multimedia.
-###Objetivos específicos 
+### Objetivos específicos 
 * Entender el funcionamiento del extendible hashing, AVL Tree, Sequential File como técnica de indexación.
 * Implementar el hashing extensible para optimizar la inserción y búsqueda de registros, adaptando dinámicamente el tamaño del índice.
 * Minimizar colisiones y asegurar tiempos de búsqueda constantes en grandes volúmenes de datos.
