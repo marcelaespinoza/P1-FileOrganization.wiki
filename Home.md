@@ -79,6 +79,9 @@ Donde:
 
 
 ### Accesos a memoria secundaria
+![Screenshot 2024-09-30 at 4 45 29 PM](https://github.com/user-attachments/assets/3ce07985-160f-45b7-a3cd-e66e43e8bc02)
+
+
 
 ## Extendible Hash - Employees
 Los parámetros usados para esta experimentación fueron los que se muestran en la imagen.
@@ -94,6 +97,7 @@ Donde:
 
 
 ### Accesos a memoria secundaria
+![Screenshot 2024-09-30 at 4 41 12 PM](https://github.com/user-attachments/assets/5f12e87c-a8b1-43a6-b9bc-e7adc2955436)
 
 
 
