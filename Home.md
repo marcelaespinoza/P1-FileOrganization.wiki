@@ -76,6 +76,30 @@ Una ventaja clave del extendible hashing es que, a diferencia de otros métodos 
 
 ## Parse SQL
 
+Interfaz Gráfica:
+
+La ventana tiene un combo box para seleccionar el tipo de índice (AVL, extendible, secuencial).
+Un campo de texto donde el usuario puede escribir una consulta SQL.
+Un botón para ejecutar la consulta.
+Una etiqueta que muestra "Cargando..." mientras se espera la respuesta del servidor.
+Una tabla donde se muestran los resultados de la consulta.
+Una etiqueta que muestra el tiempo que tomó obtener los datos.
+
+Ejecución de Consultas:
+
+Al hacer clic en el botón "Ejecutar", se extrae la consulta escrita y se verifica que sea una sentencia SELECT.
+Si hay una cláusula WHERE con una condición key=valor, se construye una URL para hacer una petición a una API local.
+Si no hay cláusula WHERE, se hace una petición para obtener todos los registros de la tabla seleccionada.
+Los resultados se muestran en la tabla si la respuesta de la API es exitosa.
+
+Manejo de Errores:
+
+El código maneja errores de conexión y problemas en el procesamiento de la respuesta de la API, mostrando mensajes en la interfaz.
+Visualización de Resultados:
+
+Los datos obtenidos se muestran en una tabla y se indica el tiempo que tomó obtenerlos.
+
+
 ## Experimentación 
 
 ## Sequential File - Game
