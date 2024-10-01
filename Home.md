@@ -99,6 +99,10 @@ Visualización de Resultados:
 
 Los datos obtenidos se muestran en una tabla y se indica el tiempo que tomó obtenerlos.
 
+<img width="595" alt="Screenshot 2024-10-01 at 5 45 22 PM" src="https://github.com/user-attachments/assets/f9e6da4b-18cc-4640-80eb-330d14ebbc5b">
+
+<img width="590" alt="Screenshot 2024-10-01 at 5 47 39 PM" src="https://github.com/user-attachments/assets/bab9f1c7-d072-4277-ae7c-5d078a2145e6">
+
 
 ## Experimentación 
 
